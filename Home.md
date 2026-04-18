@@ -68,6 +68,13 @@ If you want to study a clean, transparent agent loop and see how the pieces fit 
 
 ---
 
+## Design Philosophy
+
+LORA is guided by a set of seven epistemological principles that define how the system reasons, escalates, and structures information. These principles serve as the north star for all architectural and implementation decisions.
+
+See the full page:  
+➡️ **[Design Philosophy](./Design-Philosophy)**
+
 ## **Wiki Structure**
 
 This Wiki will expand to include:
