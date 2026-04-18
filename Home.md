@@ -3,6 +3,7 @@
 Welcome to the LORA Agent Demo Wiki — the home of LORA (Locally Orchestrated Research Agent), a clean, modular, local‑first research agent designed to demonstrate modern agentic workflows without the weight of a full framework.
 
 This project shows how to build an agent that is:
+
 • Local-first
 • Composable
 • Observable
@@ -13,6 +14,7 @@ LORA is intentionally minimal. It’s not a framework — it’s a reference arc
 
 What LORA Demonstrates
 The demo highlights a practical, transparent agent workflow:
+
 • Local embedding generation
 • Retrieval + summarization loop
 • A simple orchestrator
@@ -24,18 +26,21 @@ The goal is clarity over complexity. Every component is visible, inspectable, an
 
 Why Build LORA
 Most agent frameworks today are:
+
 • heavy
 • abstract
 • cloud-dependent
 • difficult to customize
 
 LORA takes the opposite approach:
+
 • Small surface area
 • Explicit logic
 • Local execution by default
 • Cloud integration only when you choose it
 
 This makes it ideal for:
+
 • demos
 • teaching
 • prototyping
@@ -44,6 +49,7 @@ This makes it ideal for:
 
 Who This Project Is For
 LORA is built for developers who want:
+
 • a transparent agent architecture
 • a local-first workflow
 • a reference implementation for Azure AI Foundry
@@ -53,6 +59,7 @@ If you want to study a clean, transparent agent loop and see how the pieces fit 
 
 Wiki Structure
 This Wiki will expand to include:
+
 • Architecture Overview
 • Runtime Loop
 • Tool System
@@ -66,6 +73,7 @@ Each page will build on the Home page, forming a complete, readable guide to the
 Status
 The project is in active development.
 As features evolve, this Wiki will track:
+
 • new capabilities
 • architectural decisions
 • design patterns
