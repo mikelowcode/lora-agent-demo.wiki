@@ -1,4 +1,5 @@
-LORA Agent Demo
+# LORA Agent Demo
+
 Welcome to the LORA Agent Demo Wiki — the home of LORA (Locally Orchestrated Research Agent), a fully local, multi‑agent research system built with strict layer separation, a pluggable runtime, and a complete SvelteKit UI.
 LORA is not a framework. It is a reference architecture for developers who want to understand how a modern agentic system actually works — end‑to‑end, with no black boxes and no cloud dependencies.
 ---
