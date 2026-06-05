@@ -120,10 +120,16 @@ Each page will build on the Home page, forming a complete, readable guide to the
 # Status
 
 The project is in active development.
+
 As features evolve, this Wiki will track:
+
 • new capabilities
+
 • architectural decisions
+
 • design patterns
+
 • implementation notes
+
 ---
 
